@@ -151,10 +151,6 @@
               color: #000 !important;
             }
 
-
-
-
-
             input#search {
               flex-grow: 1;
               background: #0d1117;
@@ -282,13 +278,8 @@
           >
         </p>
 
-
-
-
           <span class="topbar-date">⚡ One-Click-Copy "Pixel Portal Name"</span>
         </div>
-
-
 
     <div id="table"></div>
 </div>
@@ -396,26 +387,6 @@
           Object.values(data).some(v => String(v).toLowerCase().includes(value))
       );
   });
-
-  function scrollTable(direction) {
-      const container = document
-        .getElementById("loco-table")
-        .querySelector(".tabulator-tableholder");
-
-      if (!container) return;
-
-      if (direction === "top") {
-        container.scrollTo({
-          top: 0,
-          behavior: "instant",
-        });
-      } else if (direction === "bottom") {
-        container.scrollTo({
-          top: container.scrollHeight,
-          behavior: "instant",
-        });
-      }
-  }
 
   loadData();
 </script>
